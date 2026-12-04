@@ -1,5 +1,3 @@
-"""Pydantic-модели API."""
-
 from datetime import datetime
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
